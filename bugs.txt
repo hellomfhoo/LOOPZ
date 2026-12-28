@@ -1,0 +1,4 @@
+----------------------------------------
+[2026-12-28 09:10:12 IST (2026-12-28 03:40:12 UTC)]
+App: LOOPZ v49 (202608151) | Device: Setup Check | Android: verify
+Issue: Initial setup test — LOOPZ bug reporting connected.
