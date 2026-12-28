@@ -1,5 +1,6 @@
 # LOOPZ Device Ban List
-# Add one AID or WID (from devices.txt or bugs.txt) per line.
+# Add one LID (LPZ-XXXX-XXXX-XXXX), AID, or WID per line.
 # Optional reason after a pipe character (|).
-# Example:
+# Examples:
+# LPZ-9BBC-4F51-BC0A | Reason shown on banned screen
 # 9F4A2C8B1E773D01 | Reason shown on banned screen
