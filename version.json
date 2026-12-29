@@ -2,14 +2,14 @@
   "ok": true,
   "hasRelease": true,
   "repo": "hellomfhoo/LOOPZ",
-  "tag": "v66",
-  "version": "66",
-  "versionNum": 66,
-  "versionCode": 202608168,
-  "apkName": "LOOPZ_v66_signed.apk",
+  "tag": "v67",
+  "version": "67",
+  "versionNum": 67,
+  "versionCode": 202608169,
+  "apkName": "LOOPZ_v67_signed.apk",
   "apkSize": 53974321,
-  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v66/LOOPZ_v66_signed.apk",
-  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v66",
-  "notes": "versionCode: 202608168\n\n### What's New in v66\n- **Instant ban/unban checks on every launch (0 Worker requests):** Removed the 24h cooldown on raw GitHub `banned.txt` checks so Admin bans/unbans apply on the very next app open\n- **Live device version tracking (Worker v1.5):** Updating LOOPZ now updates your existing `LID` entry in `devices.txt` with the new version instead of keeping the old version",
-  "publishedAt": "2026-12-29T14:55:55Z"
+  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v67/LOOPZ_v67_signed.apk",
+  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v67",
+  "notes": "versionCode: 202608169\n\n### What's New in v67\n- **Instant 0-second manual ban/unban rechecks (0 Worker requests):**\n  - Tapping **Check Status Again** now fetches the uncached GitHub Contents API (`Accept: application/vnd.github.raw`), bypassing Fastly's 5-minute `raw.githubusercontent.com` CDN cache\n  - Automatic fallback to `raw.githubusercontent.com` if rate-limited or unreachable\n  - Normal launch checks remain on `raw.githubusercontent.com` (unlimited, 0 Worker requests)",
+  "publishedAt": "2026-12-29T15:23:51Z"
 }
