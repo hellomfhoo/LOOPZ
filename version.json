@@ -2,14 +2,14 @@
   "ok": true,
   "hasRelease": true,
   "repo": "hellomfhoo/LOOPZ",
-  "tag": "v60",
-  "version": "60",
-  "versionNum": 60,
-  "versionCode": 202608162,
-  "apkName": "LOOPZ_v60_signed.apk",
+  "tag": "v61",
+  "version": "61",
+  "versionNum": 61,
+  "versionCode": 202608163,
+  "apkName": "LOOPZ_v61_signed.apk",
   "apkSize": 53970225,
-  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v60/LOOPZ_v60_signed.apk",
-  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v60",
-  "notes": "versionCode: 202608162\n\n### What's New in v60\n- **Eliminated bottom-bar tab-switch & transition animation lag:**\n  - Removed heavy 3D `rotationY`, `cameraDistance`, `scaleX/Y`, and `translationY` GPU layers from `TabBoxAnim` (kept crisp, fast `translationX(120f)` + `alpha` slide)\n  - Cut stagger delay from `65ms` \u2192 `28ms` per card\n  - Tightened spring (`damping 0.70 \u2192 0.88`, `stiffness 240 \u2192 480`) for snappy, butter-smooth switching",
-  "publishedAt": "2026-12-29T10:42:02Z"
+  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v61/LOOPZ_v61_signed.apk",
+  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v61",
+  "notes": "versionCode: 202608163\n\n### What's New in v61\n- **Fixed playback `NoSuchMethodError` on Android 8\u201312 (including Android 11):**\n  - Patched `j$/net/URLDecoder.decode(String, Charset)` and `j$/net/URLEncoder.encode(String, Charset)` (API 33+ only) to delegate via `Charset.name()` to the API-1 compatible `(String, String)` overload",
+  "publishedAt": "2026-12-29T12:36:41Z"
 }
