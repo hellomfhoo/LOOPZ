@@ -1,15 +1,8 @@
 {
-  "ok": true,
-  "hasRelease": true,
-  "repo": "hellomfhoo/LOOPZ",
-  "tag": "v68",
-  "version": "68",
-  "versionNum": 68,
-  "versionCode": 202608170,
-  "apkName": "LOOPZ_v68_signed.apk",
-  "apkSize": 53974321,
-  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v68/LOOPZ_v68_signed.apk",
-  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v68",
-  "notes": "versionCode: 202608170\n\n### What's New in v68\n- **Fixed prefetch lag when the first song loads (`PrefetchGate`):**\n  - Delayed next-track prefetch by **4 seconds** after `STATE_READY` so the current song gets full CPU/bandwidth on startup\n  - Deduplicated repeated `STATE_READY` events so the same next track is never prefetched 2\u20133\u00d7 in a row\n  - Automatically cancels pending prefetches when skipping rapidly through tracks",
-  "publishedAt": "2026-12-29T15:39:48Z"
+  "versionCode": 202608171,
+  "versionName": "69",
+  "tag": "v69",
+  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v69/LOOPZ_v69_signed.apk",
+  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v69",
+  "notes": "- Sequential 1-by-1 download queue (no delay) for bulk downloads\n- Instant ban/unban checks on every launch (uncached GitHub API with raw fallback)\n- System notifications for new versions and announcements\n- In-memory cache + async background writes for Liked Music (+) button"
 }
