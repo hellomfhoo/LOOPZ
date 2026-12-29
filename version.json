@@ -1,8 +1,8 @@
 {
-  "versionCode": 202608171,
-  "versionName": "69",
-  "tag": "v69",
-  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v69/LOOPZ_v69_signed.apk",
-  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v69",
-  "notes": "- Sequential 1-by-1 download queue (no delay) for bulk downloads\n- Instant ban/unban checks on every launch (uncached GitHub API with raw fallback)\n- System notifications for new versions and announcements\n- In-memory cache + async background writes for Liked Music (+) button"
+  "versionCode": 202608172,
+  "versionName": "70",
+  "tag": "v70",
+  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v70/LOOPZ_v70_signed.apk",
+  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v70",
+  "notes": "- Auto-invalidate cached URL and retry once on HTTP 403 during bulk downloads\n- Logs 403 download recovery under LOOPZ-403"
 }
