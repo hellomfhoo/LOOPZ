@@ -2,14 +2,14 @@
   "ok": true,
   "hasRelease": true,
   "repo": "hellomfhoo/LOOPZ",
-  "tag": "v63",
-  "version": "63",
-  "versionNum": 63,
-  "versionCode": 202608165,
-  "apkName": "LOOPZ_v63_signed.apk",
+  "tag": "v64",
+  "version": "64",
+  "versionNum": 64,
+  "versionCode": 202608166,
+  "apkName": "LOOPZ_v64_signed.apk",
   "apkSize": 53970225,
-  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v63/LOOPZ_v63_signed.apk",
-  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v63",
-  "notes": "versionCode: 202608165\n\n### What's New in v63\n- **Matched Album action row layout to Playlist:**\n  - Removed the small mini album cover photo on the left\n  - Removed the extra double-gap `Spacer` after Add-to-queue so `[+] [download] [add-to-queue] [shuffle]` sit evenly on the left (`18dp` spacing)\n  - Restored the round white Play button on the right",
-  "publishedAt": "2026-12-29T13:03:20Z"
+  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v64/LOOPZ_v64_signed.apk",
+  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v64",
+  "notes": "versionCode: 202608166\n\n### What's New in v64\n- **Matched Album screen to Playlist screen:**\n  - Removed extra `16dp` `Spacer` between **Download** and **Add to queue** so all 4 icons (`[+] [download] [add-to-queue] [shuffle]`) sit evenly with `18dp` spacing\n  - Changed gray **`Album : `** subtitle to crisp white **`Album \u2022 Spotify`** (matching **`Playlist \u2022 Spotify`**)",
+  "publishedAt": "2026-12-29T13:36:30Z"
 }
