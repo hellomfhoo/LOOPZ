@@ -2,14 +2,14 @@
   "ok": true,
   "hasRelease": true,
   "repo": "hellomfhoo/LOOPZ",
-  "tag": "v65",
-  "version": "65",
-  "versionNum": 65,
-  "versionCode": 202608167,
-  "apkName": "LOOPZ_v65_signed.apk",
+  "tag": "v66",
+  "version": "66",
+  "versionNum": 66,
+  "versionCode": 202608168,
+  "apkName": "LOOPZ_v66_signed.apk",
   "apkSize": 53974321,
-  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v65/LOOPZ_v65_signed.apk",
-  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v65",
-  "notes": "versionCode: 202608167\n\n### What's New in v65\n- **Remote GitHub Raw features (0 Worker requests):**\n  - **`config.json`:** Remote maintenance mode + `minVersionCode` force-update gate\n  - **`announcements.json`:** One-time in-app announcement popup with optional action button\n  - **`featured.json`:** Remote featured picks sheet with clickable deep links\n- Controlled live from the new standalone **LOOPZ Admin** app (backed by `loopz-worker` v1.4)",
-  "publishedAt": "2026-12-29T14:29:53Z"
+  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v66/LOOPZ_v66_signed.apk",
+  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v66",
+  "notes": "versionCode: 202608168\n\n### What's New in v66\n- **Instant ban/unban checks on every launch (0 Worker requests):** Removed the 24h cooldown on raw GitHub `banned.txt` checks so Admin bans/unbans apply on the very next app open\n- **Live device version tracking (Worker v1.5):** Updating LOOPZ now updates your existing `LID` entry in `devices.txt` with the new version instead of keeping the old version",
+  "publishedAt": "2026-12-29T14:55:55Z"
 }
