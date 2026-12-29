@@ -1,13 +1,13 @@
 {
   "hasRelease": true,
-  "tag": "v71",
-  "version": "71",
-  "versionName": "71",
-  "versionNum": 71,
-  "versionCode": 202608173,
-  "apkName": "LOOPZ_v71_signed.apk",
+  "tag": "v72",
+  "version": "72",
+  "versionName": "72",
+  "versionNum": 72,
+  "versionCode": 202608174,
+  "apkName": "LOOPZ_v72_signed.apk",
   "apkSize": 53978417,
-  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v71/LOOPZ_v71_signed.apk",
-  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v71",
-  "notes": "- Live Downloads screen updates as each track finishes\n- Playlist download progress notification (x/y)\n- Fresh stream URL requested before every queued download (+ 403 retry fallback)\n- Uncached api.github.com update checks (0-second release detection)"
+  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v72/LOOPZ_v72_signed.apk",
+  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v72",
+  "notes": "- Suppressed noisy HTTP 403 download failure toast (auto-retried silently)\n- Removed Downloading playlist (x/y) notification header\n- Resilient version.json parsing + uncached api.github.com update checks"
 }
