@@ -2,14 +2,14 @@
   "ok": true,
   "hasRelease": true,
   "repo": "hellomfhoo/LOOPZ",
-  "tag": "v61",
-  "version": "61",
-  "versionNum": 61,
-  "versionCode": 202608163,
-  "apkName": "LOOPZ_v61_signed.apk",
+  "tag": "v62",
+  "version": "62",
+  "versionNum": 62,
+  "versionCode": 202608164,
+  "apkName": "LOOPZ_v62_signed.apk",
   "apkSize": 53970225,
-  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v61/LOOPZ_v61_signed.apk",
-  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v61",
-  "notes": "versionCode: 202608163\n\n### What's New in v61\n- **Fixed playback `NoSuchMethodError` on Android 8\u201312 (including Android 11):**\n  - Patched `j$/net/URLDecoder.decode(String, Charset)` and `j$/net/URLEncoder.encode(String, Charset)` (API 33+ only) to delegate via `Charset.name()` to the API-1 compatible `(String, String)` overload",
-  "publishedAt": "2026-12-29T12:36:41Z"
+  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v62/LOOPZ_v62_signed.apk",
+  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v62",
+  "notes": "versionCode: 202608164\n\n### What's New in v62\n- **Fixed `toUnmodifiableList` streaming `NoSuchMethodError` on Android 8\u201312 (Android 11):**\n  - Patched all 4 API-33+ methods in `j$/util/stream/DesugarCollectors` (`toUnmodifiableList`, `toUnmodifiableSet`, both `toUnmodifiableMap` overloads) to delegate to API-24 `Collectors.toList()` / `toSet()` / `toMap()`\n- **Fixed Album screen action row layout:** Added `16dp` spacing between the Shuffle icon and the Play button so they no longer touch/overlap",
+  "publishedAt": "2026-12-29T12:47:01Z"
 }
