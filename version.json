@@ -2,14 +2,14 @@
   "ok": true,
   "hasRelease": true,
   "repo": "hellomfhoo/LOOPZ",
-  "tag": "v59",
-  "version": "59",
-  "versionNum": 59,
-  "versionCode": 202608161,
-  "apkName": "LOOPZ_v59_signed.apk",
+  "tag": "v60",
+  "version": "60",
+  "versionNum": 60,
+  "versionCode": 202608162,
+  "apkName": "LOOPZ_v60_signed.apk",
   "apkSize": 53970225,
-  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v59/LOOPZ_v59_signed.apk",
-  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v59",
-  "notes": "versionCode: 202608161\n\n### What's New in v59\n- **Native `libloopz_guard.so` protection (`arm64-v8a` + `armeabi-v7a`, stripped, dynamic `RegisterNatives`, rolling-XOR secret vault):**\n  - Verifies APK signing certificate SHA-256 directly in C (FIPS 180-4 SHA-256, zero Java `MessageDigest` hook points)\n  - On re-sign / tamper: instantly locks the app locally on **Access Suspended** + silently reports `tampered: true` to the Worker\n  - Moved all Worker & raw GitHub URLs out of smali into obfuscated native memory (0 plaintext URLs/hashes in `.so` or smali)\n- **0-Worker-request updates via `version.json`:** Updater now checks `raw.githubusercontent.com/hellomfhoo/LOOPZ/main/version.json` first, falling back to Worker `/latest` only if unreachable",
-  "publishedAt": "2026-12-29T10:26:08Z"
+  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v60/LOOPZ_v60_signed.apk",
+  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v60",
+  "notes": "versionCode: 202608162\n\n### What's New in v60\n- **Eliminated bottom-bar tab-switch & transition animation lag:**\n  - Removed heavy 3D `rotationY`, `cameraDistance`, `scaleX/Y`, and `translationY` GPU layers from `TabBoxAnim` (kept crisp, fast `translationX(120f)` + `alpha` slide)\n  - Cut stagger delay from `65ms` \u2192 `28ms` per card\n  - Tightened spring (`damping 0.70 \u2192 0.88`, `stiffness 240 \u2192 480`) for snappy, butter-smooth switching",
+  "publishedAt": "2026-12-29T10:42:02Z"
 }
