@@ -5,4 +5,3 @@
 # LPZ-9BBC-4F51-BC0A | Reason shown on banned screen
 # 9F4A2C8B1E773D01 | Reason shown on banned screen
 LPZ-9BBC-4F51-BC0A | Suspended by admin.
-LPZ-E992-945A-C3B6 | Suspended by admin.
