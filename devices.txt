@@ -23,10 +23,10 @@ LID: LPZ-221F-0F65-6193 (VERIFIED)
 AID: FA664EB5A088E311 | WID: 073EEEEB16F6F42E
 App: LOOPZ v68 (202608170) | Device: Xiaomi Redmi Note 8 Pro | Android: 11
 ----------------------------------------
-[2026-12-29 21:23:11 IST (2026-12-29 15:53:11 UTC)]
+[2026-12-30 11:30:02 IST (2026-12-30 06:00:02 UTC)]
 LID: LPZ-AB87-8273-39FB (VERIFIED)
 AID: 88520122A24F27DB | WID: 38FBBD12B17F78DA
-App: LOOPZ v67 (202608169) | Device: motorola moto g57 power | Android: 17
+App: LOOPZ v72 (202608174) | Device: motorola moto g57 power | Android: 17
 ----------------------------------------
 [2026-12-29 21:58:12 IST (2026-12-29 16:28:12 UTC)]
 LID: LPZ-6589-441F-D48F (VERIFIED)
