@@ -1,13 +1,13 @@
 {
   "hasRelease": true,
-  "tag": "v73",
-  "version": "73",
-  "versionName": "73",
-  "versionNum": 73,
-  "versionCode": 202608175,
-  "apkName": "LOOPZ_v73_signed.apk",
+  "tag": "v74",
+  "version": "74",
+  "versionName": "74",
+  "versionNum": 74,
+  "versionCode": 202608176,
+  "apkName": "LOOPZ_v74_signed.apk",
   "apkSize": 53978417,
-  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v73/LOOPZ_v73_signed.apk",
-  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v73",
-  "notes": "- Matched Library screen loading wave size (56dp -> 45dp) to Home screen\n- Includes all v72 fixes (live Downloads updates, silent 403 retry, uncached update checks)"
+  "apkUrl": "https://github.com/hellomfhoo/LOOPZ/releases/download/v74/LOOPZ_v74_signed.apk",
+  "htmlUrl": "https://github.com/hellomfhoo/LOOPZ/releases/tag/v74",
+  "notes": "- Auto check for updates on initial launch/login (uncached GitHub API + raw fallback, 0 Worker requests)\n- Shows an in-app Update Available dialog (one-time per version) plus system notification\n- Includes all v73 fixes (45dp Library loader, live Downloads, silent 403 retry)"
 }
